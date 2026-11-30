@@ -13,6 +13,12 @@
    - Primero revisa las medidas (entre ejes), las esquinas y las colas de la línea de fase.
    - Después ajusta los laterales, igual en los dos lazos. En 2 m el perímetro cambia ~0.7 %/MHz, unos 4 mm por lateral; en 70 cm ~0.23 %/MHz, unos 0.5 mm por lateral.
 
+### Arnés de fase y ruta del coaxial
+Basado en [SARCNET: líneas de alimentación y baluns](https://www.sarcnet.org/feed-lines-and-baluns.html) y [SARCNET: línea bifilar (zip cord)](https://www.sarcnet.org/zip-cord-feed-line.html).
+- Verifica que las longitudes eléctricas del arnés de fase correspondan al VF medido del coaxial usado, no solo a la longitud física. El VF se obtiene de la primera resonancia serie de un tramo abierto: VF = 4·L·f0/c.
+- Cambia la ruta del coaxial y repite el barrido con la antena inmóvil. Si cambia la ROE, vuelve a medir con un choque adecuado para la banda y comprueba si disminuye la sensibilidad al recorrido del cable.
+- Una ROE baja por sí sola no demuestra polarización circular; usa las pruebas de la sección 3.
+
 ## 3. Polarización
 - **Con un walkie con antena vertical,** a distancia: gíralo de vertical a horizontal. La variación debe ser menor de 3 dB.
 - **Sentido:** cruzar la línea de fase en B (LHCP) debe hacer caer la señal en el cenit de un satélite o de una fuente RHCP conocida.
